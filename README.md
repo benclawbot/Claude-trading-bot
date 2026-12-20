@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/btc-trading-bot-banner.svg" alt="BTC Autonomous Trading Bot" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="BTC Autonomous Trading Bot" width="100%" />
 </p>
 
 # BTC Autonomous Trading Bot
