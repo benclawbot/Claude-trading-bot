@@ -18,7 +18,7 @@ dash>=2.14
 dash-bootstrap-components>=1.5
 
 # Config & logging
-python-dotenv>=1.0
+python-dotenv>=1.2.4
 colorlog>=6.8
 
 # Testing
