@@ -15,7 +15,7 @@ websockets>=12.0
 # Dashboard
 plotly>=5.18
 dash>=2.14
-dash-bootstrap-components>=1.5
+dash-bootstrap-components>=2.0.4
 
 # Config & logging
 python-dotenv>=1.0
