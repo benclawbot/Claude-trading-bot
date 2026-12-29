@@ -2,7 +2,7 @@
 # Build: docker build -t trading-bot .
 # Run:   docker run -d --name trading-bot -v $(pwd)/trading_bot.db:/app/trading_bot.db -v $(pwd)/models:/app/models -v $(pwd)/trading_bot.log:/app/trading_bot.log --env-file .env trading-bot
 
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 
